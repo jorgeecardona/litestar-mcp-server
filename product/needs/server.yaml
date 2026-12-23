@@ -6,7 +6,6 @@ needs:
     text: >
       When the developer mounts litestar-mcp-server, they can serve MCP tools over a single POST
       route with no second web stack.
-    must: true
     sources:
       - {kind: secondary, date: 2026-11-21, locator: "README.md#why-litestar-mcp-server"}
     proofs:
@@ -17,7 +16,6 @@ needs:
     text: >
       When the developer declares a tool, they can assign an Effect (READ, ADDITIVE, or DESTRUCTIVE)
       and the correct MCP hints are set automatically.
-    must: true
     sources:
       - {kind: secondary, date: 2026-11-21, locator: "README.md#key-features"}
     proofs:
@@ -27,7 +25,6 @@ needs:
     text: >
       When the developer declares a tool, they can give it a title of at most 64 characters, and a
       title that is too long is refused at startup.
-    must: true
     sources:
       - {kind: secondary, date: 2026-11-21, locator: "README.md#key-features"}
     proofs:
@@ -38,7 +35,6 @@ needs:
     text: >
       When a tool has a scope, the server enforces it per caller, and a caller without that scope
       gets a readable error.
-    must: true
     sources:
       - {kind: secondary, date: 2026-11-21, locator: "README.md#key-features"}
     proofs:
@@ -59,7 +55,6 @@ needs:
     text: >
       When a tool raises a known error or receives a missing argument, the agent receives a readable
       result, not an HTTP error or an exception traceback.
-    must: true
     sources:
       - {kind: secondary, date: 2026-11-21, locator: "README.md#key-features"}
     proofs:
@@ -70,7 +65,6 @@ needs:
     text: >
       When a tool raises an unexpected exception, the agent receives a safe error result and no
       internal details are leaked.
-    must: true
     sources:
       - {kind: secondary, date: 2026-11-21, locator: "README.md#key-features"}
     proofs:
@@ -90,7 +84,6 @@ needs:
     text: >
       When the developer uses Litestar dependency injection to build the tool context, the server
       resolves it through the normal Litestar DI system.
-    must: true
     sources:
       - {kind: secondary, date: 2026-11-21, locator: "README.md#quickstart"}
     proofs:
