@@ -72,6 +72,7 @@ dev = [
     "httpx>=0.27",
     "prodc>=0.11.4,<0.12",
     "pydantic>=2.7",
+    "grice>=0.1.9",
 ]
 
 [tool.pytest.ini_options]
